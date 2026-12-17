@@ -8,6 +8,17 @@ Drafting notes (this session):
   "happy anniversary" as the deadpan punchline.
 - Revision: "check-in" replaced "texting" so it reads as a text.
   Second pass: verb order drooled/cried/punched escalates cleanly.
+- Alternatives weighed and dropped: the cool side filing for
+  divorce (stock), memorizing the ceiling (greeting-card), and a
+  complaint about snoring (any roommate could send it). The brief
+  punishes lines that work as a caption for anything; drool, tears
+  and being punched into shape are things only a pillow absorbs,
+  so the inventory itself proves the speaker before the twist.
+- "Midnight check-in" also timestamps the text without spending
+  characters on a clock time, and the em dash holds the beat
+  before "happy anniversary" lands as the closing period's snap.
+- Length check: ninety characters, fifty under the gate, so the
+  line reads in one glance like a real midnight text.
 """
 import hashlib, os, sys
 LINE = ("Midnight check-in: you have drooled, cried, and punched me "
